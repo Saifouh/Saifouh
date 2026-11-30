@@ -11,13 +11,8 @@
 
 - 💼 3.5+ years of hands-on experience in **Data Science**, **AI/ML Engineering**, and **Big Data Systems**.
 - 🔬 Specialized in **Forecasting**, **Machine learning & Neural Networks**, **Gen AI Systems**, **LLM Inference**, **Quantitative Development** and **MLOps**.
-- 🧱 Previous experience includes:
-  - 🔹 **Pio-Tech** – AI solutions in banking & finance
-  - 🔹 **JARVIS Pay** – Building AI agents for e-commerce
-  - 🔹 **Aumet Inc** – Building AI/ML Solutions for Healthcare usecases (Series A Startup)
-  - 🔹 Currently **Ernst & Young Studio+** – Senior Emerging Technologies & Data Science Consultant
 
-- 🌍 Based in **Amman, Jordan** — open to remote/global opportunities.
+- 🌍 Based in **Amman, Jordan**
 - 🎓 Bachelor’s in Computer Engineering - Al Ahliyya Amman University | GPA: "Very Good"
 - 🎓 Masters in Computer Science (AI Specialization) - Georgia Institute of Technology | Loading...
 
